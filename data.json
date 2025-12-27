@@ -1,0 +1,3074 @@
+{
+  "attacks": [
+    {
+      "id": 1,
+      "date": "1948-04-13",
+      "name": "Hadassah Medical Convoy Massacre",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 78,
+      "wounded": 0,
+      "type": "Ambush",
+      "perpetrator": "Arab forces",
+      "description": "<strong>78 doctors, nurses, patients, and faculty murdered.</strong> Arab forces ambushed a medical convoy heading to Hadassah Hospital. Victims were burned alive in their vehicles. British forces nearby refused to intervene for hours as the massacre unfolded. Bodies were mutilated beyond recognition."
+    },
+    {
+      "id": 2,
+      "date": "1952-01-01",
+      "name": "Beit Jirja attack",
+      "location": "Beit Jirja",
+      "city": "Beit Jirja",
+      "coordinates": [
+        31.6,
+        34.583333
+      ],
+      "killed": 1,
+      "wounded": 0,
+      "type": "Shooting",
+      "perpetrator": "Fedayeen",
+      "description": "Fedayeen infiltrators murdered a civilian worker in the Negev desert."
+    },
+    {
+      "id": 3,
+      "date": "1953-03-17",
+      "name": "Ma'ale Akrabim massacre",
+      "location": "Scorpions Pass",
+      "city": "Scorpions Pass",
+      "coordinates": [
+        30.85,
+        35.1167
+      ],
+      "killed": 11,
+      "wounded": 2,
+      "type": "Ambush",
+      "perpetrator": "Fedayeen",
+      "description": "<strong>Passengers executed one by one.</strong> Fedayeen ambushed a bus traveling from Eilat. After stopping the bus, terrorists boarded and shot passengers at point-blank range. <strong>A pregnant woman was among those murdered.</strong>"
+    },
+    {
+      "id": 4,
+      "date": "1954-03-17",
+      "name": "Scorpions Pass attack",
+      "location": "Scorpions Pass",
+      "city": "Scorpions Pass",
+      "coordinates": [
+        30.85,
+        35.1167
+      ],
+      "killed": 11,
+      "wounded": 0,
+      "type": "Ambush",
+      "perpetrator": "Egyptian Fedayeen",
+      "description": "<strong>11 passengers slaughtered.</strong> Egyptian-backed fedayeen stopped a civilian bus and executed all passengers, including <strong>women and elderly</strong>."
+    },
+    {
+      "id": 5,
+      "date": "1956-04-11",
+      "name": "Shafrir Synagogue attack",
+      "location": "Shafrir",
+      "city": "Shafrir",
+      "coordinates": [
+        29.5575015,
+        34.9364768
+      ],
+      "killed": 5,
+      "wounded": 5,
+      "type": "Grenade Attack",
+      "perpetrator": "Fedayeen",
+      "description": "<strong>Grenades thrown into synagogue during evening prayers.</strong> Fedayeen terrorists targeted Jewish worshippers, murdering 5 including <strong>children studying Torah</strong>."
+    },
+    {
+      "id": 6,
+      "date": "1956-04-12",
+      "name": "Negev bus attack",
+      "location": "Negev",
+      "city": "Negev",
+      "coordinates": [
+        30.85,
+        34.75
+      ],
+      "killed": 3,
+      "wounded": 0,
+      "type": "Shooting",
+      "perpetrator": "Fedayeen",
+      "description": "Fedayeen murdered 3 agricultural workers, leaving their bodies in the fields."
+    },
+    {
+      "id": 7,
+      "date": "1970-05-08",
+      "name": "Avivim school bus massacre",
+      "location": "Avivim",
+      "city": "Avivim",
+      "coordinates": [
+        33.0833,
+        35.45
+      ],
+      "killed": 12,
+      "wounded": 25,
+      "type": "Ambush",
+      "perpetrator": "PFLP-GC",
+      "description": "<strong>9 CHILDREN MURDERED.</strong> PFLP terrorists fired rockets at a school bus full of children. <strong>The youngest victim was 6 years old.</strong> Children's bodies were torn apart by shrapnel. 19 children were orphaned in a single attack."
+    },
+    {
+      "id": 8,
+      "date": "1972-05-30",
+      "name": "Lod Airport massacre",
+      "location": "Lod",
+      "city": "Lod",
+      "coordinates": [
+        31.9514,
+        34.8883
+      ],
+      "killed": 26,
+      "wounded": 80,
+      "type": "Shooting",
+      "perpetrator": "Japanese Red Army/PFLP",
+      "description": "<strong>26 murdered in cold blood.</strong> Japanese Red Army terrorists, working with PFLP, opened fire with automatic weapons on crowds at the airport. Victims included Christian pilgrims from Puerto Rico. Terrorists threw grenades at the wounded."
+    },
+    {
+      "id": 9,
+      "date": "1974-04-11",
+      "name": "Kiryat Shmona massacre",
+      "location": "Kiryat Shmona",
+      "city": "Kiryat Shmona",
+      "coordinates": [
+        33.2075,
+        35.5708
+      ],
+      "killed": 18,
+      "wounded": 15,
+      "type": "Shooting",
+      "perpetrator": "PFLP-GC",
+      "description": "<strong>8 CHILDREN SLAUGHTERED.</strong> Terrorists went apartment to apartment, executing families. <strong>Entire families were wiped out, including babies in their cribs.</strong> One family lost 5 members. Terrorists deliberately targeted children's bedrooms."
+    },
+    {
+      "id": 10,
+      "date": "1974-05-15",
+      "name": "Ma'alot school massacre",
+      "location": "Ma'alot",
+      "city": "Ma'alot",
+      "coordinates": [
+        33.0167,
+        35.2667
+      ],
+      "killed": 31,
+      "wounded": 70,
+      "type": "Hostage Taking",
+      "perpetrator": "DFLP",
+      "description": "<strong>22 CHILDREN MURDERED.</strong> DFLP terrorists took 115 schoolchildren hostage on a field trip. When rescue was attempted, terrorists opened fire on the children and threw grenades. <strong>Children aged 14-16 were executed.</strong> Many were shot while trying to shield their friends."
+    },
+    {
+      "id": 11,
+      "date": "1975-03-05",
+      "name": "Savoy Hotel attack",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 11,
+      "wounded": 0,
+      "type": "Hostage Taking",
+      "perpetrator": "Fatah",
+      "description": "Fatah terrorists arrived by boat and seized the beachfront hotel. 8 hostages murdered including tourists. <strong>A Holocaust survivor was among the victims.</strong>"
+    },
+    {
+      "id": 12,
+      "date": "1975-07-04",
+      "name": "Zion Square bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 15,
+      "wounded": 77,
+      "type": "Bombing",
+      "perpetrator": "PLO",
+      "description": "<strong>15 murdered while shopping.</strong> PLO placed a bomb disguised inside a refrigerator. Explosion tore through crowded market street. <strong>Victims included a pregnant woman and children.</strong> Body parts scattered across the square."
+    },
+    {
+      "id": 13,
+      "date": "1978-03-11",
+      "name": "Coastal Road massacre",
+      "location": "Coastal Road",
+      "city": "Coastal Road",
+      "coordinates": [
+        32.2,
+        34.85
+      ],
+      "killed": 38,
+      "wounded": 71,
+      "type": "Bus Hijacking",
+      "perpetrator": "Fatah",
+      "description": "<strong>13 CHILDREN MURDERED.</strong> Fatah terrorists hijacked two buses full of families on a Saturday outing. <strong>American photographer Gail Rubin was murdered first on the beach.</strong> Terrorists shot passengers at point-blank range. A mother was killed shielding her children. The deadliest terror attack in Israeli history until October 7."
+    },
+    {
+      "id": 14,
+      "date": "1980-04-07",
+      "name": "Misgav Am hostage crisis",
+      "location": "Kibbutz Misgav Am",
+      "city": "Kibbutz Misgav Am",
+      "coordinates": [
+        33.2833,
+        35.5333
+      ],
+      "killed": 3,
+      "wounded": 7,
+      "type": "Hostage Taking",
+      "perpetrator": "ALF",
+      "description": "<strong>Terrorists seized a nursery full of infants and toddlers.</strong> Arab Liberation Front held babies hostage. A 2-year-old child and his father were murdered. The kibbutz secretary was killed trying to protect the children."
+    },
+    {
+      "id": 15,
+      "date": "1989-07-06",
+      "name": "Bus 405 attack",
+      "location": "Kiryat Yearim",
+      "city": "Kiryat Yearim",
+      "coordinates": [
+        31.8,
+        35.1
+      ],
+      "killed": 16,
+      "wounded": 27,
+      "type": "Bus Attack",
+      "perpetrator": "PIJ",
+      "description": "<strong>16 passengers murdered.</strong> A terrorist grabbed the steering wheel of a crowded bus and drove it off a cliff into a ravine. <strong>Women and elderly crushed in the wreckage.</strong> Survivors heard screams of the dying for hours."
+    },
+    {
+      "id": 16,
+      "date": "1990-05-20",
+      "name": "Rishon LeZion massacre",
+      "location": "Rishon LeZion",
+      "city": "Rishon LeZion",
+      "coordinates": [
+        31.973,
+        34.7925
+      ],
+      "killed": 7,
+      "wounded": 16,
+      "type": "Shooting",
+      "perpetrator": "Israeli",
+      "description": "Seven Palestinian workers killed by an Israeli gunman."
+    },
+    {
+      "id": 17,
+      "date": "1993-04-16",
+      "name": "Mehola Junction bombing",
+      "location": "Mehola Junction",
+      "city": "Mehola Junction",
+      "coordinates": [
+        32.3167,
+        35.5167
+      ],
+      "killed": 1,
+      "wounded": 10,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas/PIJ",
+      "description": "<strong>First suicide bombing in Israel.</strong> Hamas began its campaign of suicide terror. The bomber drove an explosive-laden vehicle into a bus, inaugurating decades of civilian massacres."
+    },
+    {
+      "id": 18,
+      "date": "1994-04-06",
+      "name": "Afula bus bombing",
+      "location": "Afula",
+      "city": "Afula",
+      "coordinates": [
+        32.6074,
+        35.2894
+      ],
+      "killed": 8,
+      "wounded": 40,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>8 murdered while waiting for bus.</strong> Hamas suicide bomber detonated in crowded bus station. <strong>A 17-year-old girl died shielding her friend.</strong> Body parts scattered across the station."
+    },
+    {
+      "id": 19,
+      "date": "1994-04-13",
+      "name": "Hadera bus station bombing",
+      "location": "Hadera",
+      "city": "Hadera",
+      "coordinates": [
+        32.434,
+        34.9196
+      ],
+      "killed": 5,
+      "wounded": 30,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>5 murdered, 30 wounded.</strong> Hamas struck again one week after Afula. <strong>Pregnant woman severely wounded.</strong> Witnesses described scenes of carnage and screaming."
+    },
+    {
+      "id": 20,
+      "date": "1994-10-19",
+      "name": "Dizengoff Street bus bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 22,
+      "wounded": 50,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>22 MURDERED on morning commute.</strong> Hamas bomber detonated on packed Bus No. 5 on Dizengoff Street. <strong>Bodies flew from windows.</strong> The bus was torn in half. Among the dead: <strong>a mother and her daughter, soldiers heading to base, students going to school.</strong>"
+    },
+    {
+      "id": 21,
+      "date": "1994-11-11",
+      "name": "Netzarim Junction bombing",
+      "location": "Netzarim Junction",
+      "city": "Netzarim Junction",
+      "coordinates": [
+        31.4333,
+        34.45
+      ],
+      "killed": 3,
+      "wounded": 11,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>3 soldiers murdered by bicycle bomb.</strong> Islamic Jihad terrorist on an explosive-laden bicycle approached soldiers and detonated."
+    },
+    {
+      "id": 22,
+      "date": "1994-12-25",
+      "name": "Jerusalem bus bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 0,
+      "wounded": 13,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "Hamas suicide bombing on Jerusalem bus. 13 wounded, including <strong>children and elderly passengers.</strong>"
+    },
+    {
+      "id": 23,
+      "date": "1995-01-22",
+      "name": "Beit Lid massacre",
+      "location": "Beit Lid Junction",
+      "city": "Beit Lid Junction",
+      "coordinates": [
+        32.3333,
+        34.9167
+      ],
+      "killed": 22,
+      "wounded": 69,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>22 YOUNG SOLDIERS MASSACRED.</strong> Two suicide bombers struck a bus stop where soldiers waited. The first bomber detonated among the crowd. <strong>The second waited for rescuers to arrive, then detonated among the wounded.</strong> Most victims were 18-20 years old, beginning their military service."
+    },
+    {
+      "id": 24,
+      "date": "1995-04-09",
+      "name": "Kfar Darom bus attack",
+      "location": "Kfar Darom",
+      "city": "Kfar Darom",
+      "coordinates": [
+        31.3833,
+        34.3667
+      ],
+      "killed": 8,
+      "wounded": 52,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>8 murdered, including an American student.</strong> Islamic Jihad bomber drove explosives-laden van into Israeli bus. <strong>Young American Alisa Flatow, 20, killed.</strong> Her organs saved 5 lives through donation."
+    },
+    {
+      "id": 25,
+      "date": "1995-07-24",
+      "name": "Ramat Gan bus bombing",
+      "location": "Ramat Gan",
+      "city": "Ramat Gan",
+      "coordinates": [
+        32.0832,
+        34.8141
+      ],
+      "killed": 6,
+      "wounded": 30,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>6 murdered on Bus 20.</strong> Hamas suicide bomber detonated during morning rush hour in the crowded suburb. <strong>A teacher and grandmother were among the dead.</strong>"
+    },
+    {
+      "id": 26,
+      "date": "1995-08-21",
+      "name": "Ramat Eshkol bus bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 4,
+      "wounded": 100,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>American teacher among 4 murdered.</strong> Joan Davenny, a teacher from Connecticut, killed along with 3 Israelis. <strong>100 wounded.</strong> The bomber boarded a bus full of students."
+    },
+    {
+      "id": 27,
+      "date": "1996-02-25",
+      "name": "First Jerusalem bus 18 bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 26,
+      "wounded": 48,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>26 MASSACRED on Bus 18.</strong> Hamas bomber detonated on a packed commuter bus near the central bus station. <strong>Bodies thrown into street.</strong> Among the dead: soldiers, students, and workers beginning their day. Blood ran down the streets."
+    },
+    {
+      "id": 28,
+      "date": "1996-02-25",
+      "name": "Ashkelon bus station bombing",
+      "location": "Ashkelon",
+      "city": "Ashkelon",
+      "coordinates": [
+        31.6658,
+        34.5664
+      ],
+      "killed": 2,
+      "wounded": 80,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>Simultaneous attack on same day.</strong> While Jerusalem buried its dead, Hamas struck again. 2 murdered, <strong>80 wounded including a 9-year-old child</strong> who lost limbs."
+    },
+    {
+      "id": 29,
+      "date": "1996-03-03",
+      "name": "Second Jerusalem bus 18 bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 19,
+      "wounded": 7,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>19 MORE MURDERED - SAME BUS LINE ONE WEEK LATER.</strong> Hamas targeted the same Bus 18 route exactly one week after the first massacre. <strong>Among the dead: a 49-year-old mother of 5.</strong> The route became known as 'the line of death.'"
+    },
+    {
+      "id": 30,
+      "date": "1996-03-04",
+      "name": "Dizengoff Center bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 13,
+      "wounded": 130,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>13 MURDERED ON PURIM - CHILDREN'S HOLIDAY.</strong> Hamas bomber detonated outside Dizengoff Center shopping mall as families celebrated Purim. <strong>A 13-year-old boy in costume among the dead. Children's blood on their costumes.</strong> 130 wounded."
+    },
+    {
+      "id": 31,
+      "date": "1997-03-21",
+      "name": "Café Apropo bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 3,
+      "wounded": 48,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>3 women murdered at cafe.</strong> Hamas bomber walked into a crowded Tel Aviv cafe and detonated. All three victims were <strong>young women in their 20s and 30s meeting friends.</strong>"
+    },
+    {
+      "id": 32,
+      "date": "1997-07-30",
+      "name": "Mahane Yehuda Market bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 16,
+      "wounded": 178,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>16 MURDERED while shopping for Shabbat.</strong> Two Hamas bombers detonated simultaneously in Jerusalem's crowded open-air market. <strong>Elderly women shopping, merchants, mothers buying food for their families.</strong> 178 wounded. Body parts hung from market stalls."
+    },
+    {
+      "id": 33,
+      "date": "1997-09-04",
+      "name": "Ben Yehuda Street bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 5,
+      "wounded": 192,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>5 murdered including 3 teenage girls.</strong> Three Hamas bombers detonated on the crowded pedestrian mall. <strong>Smadar Elhanan, 14; Yael Botvin, 14; and Sivan Zarka, 14</strong> - three friends killed together. 192 wounded."
+    },
+    {
+      "id": 34,
+      "date": "1998-10-29",
+      "name": "Kfar Darom school bus bombing",
+      "location": "Gaza Strip",
+      "city": "Gaza Strip",
+      "coordinates": [
+        31.5017,
+        34.4668
+      ],
+      "killed": 1,
+      "wounded": 3,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>Attack on school bus full of children.</strong> Hamas targeted a bus carrying children to school. One teacher killed shielding students."
+    },
+    {
+      "id": 35,
+      "date": "1998-11-06",
+      "name": "Jerusalem bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 2,
+      "wounded": 20,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>2 murdered in coordinated attack.</strong> Two Islamic Jihad suicide bombers struck Mahane Yehuda market again. 20 wounded, including <strong>elderly shoppers.</strong>"
+    },
+    {
+      "id": 36,
+      "date": "2000-10-12",
+      "name": "Ramallah lynching",
+      "location": "Ramallah",
+      "city": "Ramallah",
+      "coordinates": [
+        31.9038,
+        35.2034
+      ],
+      "killed": 2,
+      "wounded": 0,
+      "type": "Lynching",
+      "perpetrator": "Palestinian mob",
+      "description": "<strong>Two reservists beaten, stabbed, and torn apart by mob.</strong> Vadim Nurzhitz and Yosef Avrahami were dragged from PA police station. One terrorist waved his blood-soaked hands to cheering crowd. <strong>Bodies mutilated beyond recognition.</strong>"
+    },
+    {
+      "id": 37,
+      "date": "2000-11-02",
+      "name": "Mahane Yehuda Market attack",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 2,
+      "wounded": 9,
+      "type": "Car Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>2 murdered at market.</strong> Booby-trapped car exploded near shoppers. Among the wounded were <strong>children and elderly.</strong>"
+    },
+    {
+      "id": 38,
+      "date": "2001-01-01",
+      "name": "Netanya centre bombing",
+      "location": "Netanya",
+      "city": "Netanya",
+      "coordinates": [
+        32.3215,
+        34.8532
+      ],
+      "killed": 0,
+      "wounded": 60,
+      "type": "Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>60 wounded on New Year's Day.</strong> Hamas car bomb targeted civilian crowds in city center. <strong>Children among the seriously wounded.</strong>"
+    },
+    {
+      "id": 39,
+      "date": "2001-03-04",
+      "name": "Netanya bombing",
+      "location": "Netanya",
+      "city": "Netanya",
+      "coordinates": [
+        32.3215,
+        34.8532
+      ],
+      "killed": 3,
+      "wounded": 60,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>3 murdered, 60 wounded.</strong> Hamas bomber detonated on crowded street. <strong>Victims included shoppers and workers.</strong>"
+    },
+    {
+      "id": 40,
+      "date": "2001-03-27",
+      "name": "Egged bus 6 bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 0,
+      "wounded": 28,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>28 wounded including children.</strong> Hamas bomber detonated on bus in French Hill neighborhood."
+    },
+    {
+      "id": 41,
+      "date": "2001-03-28",
+      "name": "Mifgash Shalom attack",
+      "location": "Kfar Saba",
+      "city": "Kfar Saba",
+      "coordinates": [
+        32.178,
+        34.9078
+      ],
+      "killed": 2,
+      "wounded": 4,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas/PIJ",
+      "description": "<strong>2 teenagers murdered.</strong> Suicide bomber targeted a gas station where young people gathered. <strong>Victims were 16 and 18 years old.</strong>"
+    },
+    {
+      "id": 42,
+      "date": "2001-05-18",
+      "name": "HaSharon Mall bombing",
+      "location": "Netanya",
+      "city": "Netanya",
+      "coordinates": [
+        32.3215,
+        34.8532
+      ],
+      "killed": 5,
+      "wounded": 100,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>5 murdered at shopping mall entrance.</strong> Hamas bomber detonated among families shopping on Friday. <strong>Body parts scattered across mall entrance.</strong> 100 wounded."
+    },
+    {
+      "id": 43,
+      "date": "2001-06-01",
+      "name": "Dolphinarium discotheque bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 21,
+      "wounded": 132,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>21 TEENAGERS MURDERED.</strong> Hamas bomber targeted teens waiting outside beachfront nightclub on Friday night. <strong>Average age of victims: 16. The youngest victim was 14.</strong> Bodies of children scattered on the beach. 132 wounded. The deadliest attack on teenagers in Israel's history."
+    },
+    {
+      "id": 44,
+      "date": "2001-07-16",
+      "name": "Binyamina train station bombing",
+      "location": "Binyamina",
+      "city": "Binyamina",
+      "coordinates": [
+        32.5167,
+        34.95
+      ],
+      "killed": 2,
+      "wounded": 11,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>2 soldiers murdered waiting for train.</strong> Islamic Jihad bomber struck during evening commute."
+    },
+    {
+      "id": 45,
+      "date": "2001-08-09",
+      "name": "Sbarro restaurant bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 15,
+      "wounded": 130,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>15 MURDERED INCLUDING 7 CHILDREN AND A PREGNANT WOMAN.</strong> Hamas bomber walked into crowded pizzeria full of families eating lunch. <strong>Malki Roth, 15, killed along with her entire family.</strong> A pregnant mother and her 3 children were murdered. <strong>A father and his 3 sons killed together.</strong> 130 wounded."
+    },
+    {
+      "id": 46,
+      "date": "2001-08-12",
+      "name": "Wall Street Cafe bombing",
+      "location": "Kiryat Motzkin",
+      "city": "Kiryat Motzkin",
+      "coordinates": [
+        32.8333,
+        35.0667
+      ],
+      "killed": 0,
+      "wounded": 21,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>21 wounded in cafe bombing.</strong> Islamic Jihad targeted young people at cafe. Several sustained permanent injuries."
+    },
+    {
+      "id": 47,
+      "date": "2001-09-04",
+      "name": "Jerusalem car bombings",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 0,
+      "wounded": 23,
+      "type": "Car Bombing",
+      "perpetrator": "Unknown",
+      "description": "<strong>23 wounded in series of car bombs.</strong> Multiple explosions rocked Jerusalem streets. <strong>Children and elderly among the wounded.</strong>"
+    },
+    {
+      "id": 48,
+      "date": "2001-09-09",
+      "name": "Nahariya train station bombing",
+      "location": "Nahariya",
+      "city": "Nahariya",
+      "coordinates": [
+        33.0058,
+        35.0926
+      ],
+      "killed": 3,
+      "wounded": 94,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>3 murdered, 94 wounded.</strong> Hamas bomber struck crowded train station. <strong>An Arab Israeli among the dead.</strong> Body parts thrown onto train tracks."
+    },
+    {
+      "id": 49,
+      "date": "2001-11-29",
+      "name": "Egged bus 823 bombing",
+      "location": "Haifa",
+      "city": "Haifa",
+      "coordinates": [
+        32.794,
+        34.9896
+      ],
+      "killed": 3,
+      "wounded": 9,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ/AAMB",
+      "description": "<strong>3 murdered on morning bus.</strong> Suicide bomber targeted commuters. Among the dead: <strong>a grandmother heading to visit her grandchildren.</strong>"
+    },
+    {
+      "id": 50,
+      "date": "2001-12-01",
+      "name": "Ben Yehuda Street bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 11,
+      "wounded": 188,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>11 TEENAGERS MURDERED.</strong> Two Hamas bombers detonated 20 seconds apart on the crowded pedestrian mall on Saturday night. A car bomb followed. <strong>The dead were aged 14-21.</strong> 188 wounded. Streets covered with blood."
+    },
+    {
+      "id": 51,
+      "date": "2001-12-02",
+      "name": "Haifa bus 16 bombing",
+      "location": "Haifa",
+      "city": "Haifa",
+      "coordinates": [
+        32.794,
+        34.9896
+      ],
+      "killed": 15,
+      "wounded": 40,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>15 MURDERED the next day.</strong> Hamas struck again, 24 hours after Ben Yehuda massacre. Bomber detonated on packed bus. <strong>Victims included students heading to school.</strong>"
+    },
+    {
+      "id": 52,
+      "date": "2001-12-12",
+      "name": "Neve Dekalim bus attack",
+      "location": "Gaza Strip",
+      "city": "Gaza Strip",
+      "coordinates": [
+        31.5017,
+        34.4668
+      ],
+      "killed": 0,
+      "wounded": 5,
+      "type": "Bombing",
+      "perpetrator": "Hamas",
+      "description": "Hamas bomb attack on bus. 5 wounded."
+    },
+    {
+      "id": 53,
+      "date": "2002-01-17",
+      "name": "Hadera bat mitzvah attack",
+      "location": "Hadera",
+      "city": "Hadera",
+      "coordinates": [
+        32.434,
+        34.9196
+      ],
+      "killed": 7,
+      "wounded": 33,
+      "type": "Shooting",
+      "perpetrator": "AAMB",
+      "description": "<strong>7 MURDERED AT CELEBRATION.</strong> Terrorist opened fire on bat mitzvah party. <strong>A grandmother and her granddaughter killed together.</strong> Children watched their parents murdered before their eyes."
+    },
+    {
+      "id": 54,
+      "date": "2002-01-22",
+      "name": "Jaffa Street shooting",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 2,
+      "wounded": 37,
+      "type": "Shooting",
+      "perpetrator": "AAMB",
+      "description": "<strong>2 women murdered.</strong> Terrorist opened fire on pedestrians on busy street. 37 wounded, many seriously."
+    },
+    {
+      "id": 55,
+      "date": "2002-01-25",
+      "name": "Tel Aviv Old Central Bus Station",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 0,
+      "wounded": 24,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>24 wounded including migrant workers.</strong> Suicide bombing near bus station."
+    },
+    {
+      "id": 56,
+      "date": "2002-01-27",
+      "name": "Jaffa Street bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 1,
+      "wounded": 150,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>First female suicide bomber.</strong> Wafa Idris murdered 1 and wounded 150 on busy shopping street. <strong>She was celebrated as a 'martyr' by Palestinian leadership.</strong>"
+    },
+    {
+      "id": 57,
+      "date": "2002-02-16",
+      "name": "Karnei Shomron mall bombing",
+      "location": "Karnei Shomron",
+      "city": "Karnei Shomron",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 3,
+      "wounded": 30,
+      "type": "Suicide Bombing",
+      "perpetrator": "PFLP",
+      "description": "<strong>3 TEENAGERS MURDERED.</strong> PFLP bomber targeted mall on Saturday night. <strong>Victims were 15, 16, and 16 years old.</strong> They were buying pizza when the bomb exploded."
+    },
+    {
+      "id": 58,
+      "date": "2002-02-18",
+      "name": "Ma'ale Adumim attack",
+      "location": "Ma'ale Adumim",
+      "city": "Ma'ale Adumim",
+      "coordinates": [
+        31.7778,
+        35.3
+      ],
+      "killed": 1,
+      "wounded": 0,
+      "type": "Shooting",
+      "perpetrator": "Unknown",
+      "description": "<strong>Police officer murdered.</strong> Ambush shooting on highway."
+    },
+    {
+      "id": 59,
+      "date": "2002-02-19",
+      "name": "Ein Arik checkpoint attack",
+      "location": "Ramallah",
+      "city": "Ramallah",
+      "coordinates": [
+        31.9038,
+        35.2034
+      ],
+      "killed": 6,
+      "wounded": 0,
+      "type": "Shooting",
+      "perpetrator": "AAMB",
+      "description": "<strong>6 soldiers murdered.</strong> Terrorists attacked IDF checkpoint at night. <strong>Young soldiers killed in ambush.</strong>"
+    },
+    {
+      "id": 60,
+      "date": "2002-02-22",
+      "name": "Efrat attack",
+      "location": "Efrat",
+      "city": "Efrat",
+      "coordinates": [
+        31.65,
+        35.15
+      ],
+      "killed": 1,
+      "wounded": 0,
+      "type": "Shooting",
+      "perpetrator": "Unknown",
+      "description": "<strong>Father murdered in front of his children.</strong> Shooting attack on family vehicle."
+    },
+    {
+      "id": 61,
+      "date": "2002-02-27",
+      "name": "Ma'ale Adumim attack",
+      "location": "Ma'ale Adumim",
+      "city": "Ma'ale Adumim",
+      "coordinates": [
+        31.7778,
+        35.3
+      ],
+      "killed": 1,
+      "wounded": 4,
+      "type": "Shooting",
+      "perpetrator": "Unknown",
+      "description": "<strong>Policewoman murdered.</strong> Shooting attack on security patrol."
+    },
+    {
+      "id": 62,
+      "date": "2002-03-02",
+      "name": "Beit Yisrael bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 11,
+      "wounded": 50,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>11 MURDERED INCLUDING 7 CHILDREN.</strong> Suicide bomber struck as families left synagogue after Shabbat service. <strong>Entire families wiped out. Parents watching their babies die in the street.</strong> The Nehmad family lost 4 members. Blood of children ran down the stairs."
+    },
+    {
+      "id": 63,
+      "date": "2002-03-05",
+      "name": "Afula bus station bombing",
+      "location": "Afula",
+      "city": "Afula",
+      "coordinates": [
+        32.6074,
+        35.2894
+      ],
+      "killed": 1,
+      "wounded": 3,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>Young woman murdered.</strong> Suicide bombing at bus station."
+    },
+    {
+      "id": 64,
+      "date": "2002-03-09",
+      "name": "Café Moment bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 11,
+      "wounded": 54,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>11 murdered at Saturday night cafe.</strong> Hamas bomber walked into trendy Jerusalem cafe. <strong>Young people enjoying their evening were torn apart.</strong> Blood splattered on the walls."
+    },
+    {
+      "id": 65,
+      "date": "2002-03-20",
+      "name": "Bus 823 attack",
+      "location": "Afula",
+      "city": "Afula",
+      "coordinates": [
+        32.6074,
+        35.2894
+      ],
+      "killed": 7,
+      "wounded": 30,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>7 murdered on commuter bus.</strong> Islamic Jihad bomber detonated during morning rush. <strong>Workers heading to jobs killed.</strong>"
+    },
+    {
+      "id": 66,
+      "date": "2002-03-21",
+      "name": "King George Street bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 3,
+      "wounded": 90,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>3 murdered on crowded shopping street.</strong> Bomber detonated in center of Jerusalem. 90 wounded, many permanently maimed."
+    },
+    {
+      "id": 67,
+      "date": "2002-03-27",
+      "name": "Park Hotel bombing (Passover massacre)",
+      "location": "Netanya",
+      "city": "Netanya",
+      "coordinates": [
+        32.3215,
+        34.8532
+      ],
+      "killed": 30,
+      "wounded": 140,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>30 MURDERED AT PASSOVER SEDER.</strong> Hamas bomber walked into hotel dining room as families celebrated the Jewish holiday of freedom. <strong>Elderly Holocaust survivors killed. Grandparents, parents, and children murdered at the same table.</strong> Many elderly victims died from injuries in following weeks. Blood mixed with Passover wine. The attack triggered Operation Defensive Shield."
+    },
+    {
+      "id": 68,
+      "date": "2002-03-29",
+      "name": "Kiryat Yovel supermarket bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 2,
+      "wounded": 28,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>2 murdered while grocery shopping.</strong> Female bomber targeted families. <strong>A mother and security guard killed.</strong>"
+    },
+    {
+      "id": 69,
+      "date": "2002-03-30",
+      "name": "Tel Aviv cafe bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 1,
+      "wounded": 32,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>Young woman murdered at cafe.</strong> 32 wounded including tourists."
+    },
+    {
+      "id": 70,
+      "date": "2002-03-31",
+      "name": "Matza Restaurant bombing",
+      "location": "Haifa",
+      "city": "Haifa",
+      "coordinates": [
+        32.794,
+        34.9896
+      ],
+      "killed": 15,
+      "wounded": 35,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>15 MURDERED INCLUDING 3 GENERATIONS OF ONE FAMILY.</strong> Hamas bomber entered restaurant during Passover meal. <strong>A grandfather, father, and grandson killed together.</strong> Arab Israelis among the dead."
+    },
+    {
+      "id": 71,
+      "date": "2002-04-10",
+      "name": "Yagur Junction bombing",
+      "location": "Haifa",
+      "city": "Haifa",
+      "coordinates": [
+        32.794,
+        34.9896
+      ],
+      "killed": 8,
+      "wounded": 22,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>8 murdered on bus.</strong> Hamas bomber targeted morning commute. Bodies thrown from windows."
+    },
+    {
+      "id": 72,
+      "date": "2002-04-12",
+      "name": "Mahane Yehuda bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 6,
+      "wounded": 104,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>6 murdered by female bomber.</strong> Woman disguised as pregnant detonated in crowded market. <strong>Used her fake pregnancy belly to hide the bomb.</strong> 104 wounded."
+    },
+    {
+      "id": 73,
+      "date": "2002-05-07",
+      "name": "Sheffield Club bombing",
+      "location": "Rishon LeZion",
+      "city": "Rishon LeZion",
+      "coordinates": [
+        31.973,
+        34.7925
+      ],
+      "killed": 16,
+      "wounded": 55,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>16 MURDERED while playing pool.</strong> Hamas bomber entered the pool hall on Tuesday night. <strong>Young people enjoying their evening were massacred.</strong> Bodies scattered among the pool tables."
+    },
+    {
+      "id": 74,
+      "date": "2002-05-19",
+      "name": "Netanya market bombing",
+      "location": "Netanya",
+      "city": "Netanya",
+      "coordinates": [
+        32.3215,
+        34.8532
+      ],
+      "killed": 3,
+      "wounded": 56,
+      "type": "Suicide Bombing",
+      "perpetrator": "PFLP",
+      "description": "<strong>3 murdered at market.</strong> Bomber dressed as soldier. <strong>Elderly shoppers among the dead.</strong>"
+    },
+    {
+      "id": 75,
+      "date": "2002-05-22",
+      "name": "Rothschild Street bombing",
+      "location": "Rishon LeZion",
+      "city": "Rishon LeZion",
+      "coordinates": [
+        31.973,
+        34.7925
+      ],
+      "killed": 2,
+      "wounded": 40,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>2 murdered on pedestrian mall.</strong> Hamas bomber targeted evening crowds."
+    },
+    {
+      "id": 76,
+      "date": "2002-05-27",
+      "name": "Petah Tikva mall bombing",
+      "location": "Petah Tikva",
+      "city": "Petah Tikva",
+      "coordinates": [
+        32.0841,
+        34.8878
+      ],
+      "killed": 2,
+      "wounded": 37,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>Grandmother and granddaughter murdered.</strong> Bomber targeted families at mall entrance. <strong>Ruth Peled, 56, and her granddaughter Sinai, 2, killed together.</strong>"
+    },
+    {
+      "id": 77,
+      "date": "2002-06-05",
+      "name": "Megiddo Junction bombing",
+      "location": "Megiddo Junction",
+      "city": "Megiddo Junction",
+      "coordinates": [
+        32.5833,
+        35.1833
+      ],
+      "killed": 17,
+      "wounded": 43,
+      "type": "Car Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>17 MURDERED in massive explosion.</strong> Islamic Jihad car bomb detonated next to bus. <strong>Bodies thrown 100 meters.</strong> Bus completely destroyed. 43 wounded, many lost limbs."
+    },
+    {
+      "id": 78,
+      "date": "2002-06-11",
+      "name": "Herzliya shawarma bombing",
+      "location": "Herzliya",
+      "city": "Herzliya",
+      "coordinates": [
+        32.1663,
+        34.8463
+      ],
+      "killed": 1,
+      "wounded": 15,
+      "type": "Suicide Bombing",
+      "perpetrator": "Unknown",
+      "description": "<strong>Teenage girl murdered.</strong> 15-year-old killed at restaurant."
+    },
+    {
+      "id": 79,
+      "date": "2002-06-18",
+      "name": "Patt Junction bus bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 19,
+      "wounded": 74,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>19 MURDERED on morning bus.</strong> Hamas bomber detonated on packed Bus 32A. <strong>High school students heading to school among the dead.</strong> Parents identified children by scraps of school uniforms."
+    },
+    {
+      "id": 80,
+      "date": "2002-06-19",
+      "name": "French Hill bus stop bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 7,
+      "wounded": 50,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>7 murdered waiting for bus.</strong> Bomber struck as crowds waited at busy stop. <strong>A mother and daughter killed together.</strong>"
+    },
+    {
+      "id": 81,
+      "date": "2002-07-17",
+      "name": "Neve Shaanan bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 5,
+      "wounded": 38,
+      "type": "Double Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>5 murdered in double bombing.</strong> Two Islamic Jihad bombers struck minutes apart near bus station."
+    },
+    {
+      "id": 82,
+      "date": "2002-07-31",
+      "name": "Hebrew University bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 9,
+      "wounded": 85,
+      "type": "Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>9 MURDERED including 5 Americans.</strong> Hamas planted bomb in cafeteria. <strong>Students from around the world killed during lunch.</strong> Among the dead: young researchers and doctoral students."
+    },
+    {
+      "id": 83,
+      "date": "2002-08-04",
+      "name": "Egged bus 361 bombing",
+      "location": "Meron Junction",
+      "city": "Meron Junction",
+      "coordinates": [
+        32.988504,
+        35.4438439
+      ],
+      "killed": 9,
+      "wounded": 50,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>9 murdered including entire Philippine family.</strong> Hamas bomber struck bus in Galilee. <strong>Grandmother, mother, and two children from one family killed.</strong>"
+    },
+    {
+      "id": 84,
+      "date": "2002-09-18",
+      "name": "Umm al-Fahm bombing",
+      "location": "Umm al-Fahm",
+      "city": "Umm al-Fahm",
+      "coordinates": [
+        32.5158385,
+        35.152491
+      ],
+      "killed": 1,
+      "wounded": 3,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>Police officer murdered.</strong> Hamas bomber targeted security forces near Arab town."
+    },
+    {
+      "id": 85,
+      "date": "2002-09-19",
+      "name": "Allenby Street bus bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 6,
+      "wounded": 70,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>6 murdered on bus.</strong> Hamas bomber detonated during evening rush. 70 wounded."
+    },
+    {
+      "id": 86,
+      "date": "2002-10-10",
+      "name": "Shlomo Hamekhel Street bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 1,
+      "wounded": 30,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>Woman murdered on street.</strong> Hamas bombing wounded 30."
+    },
+    {
+      "id": 87,
+      "date": "2002-10-21",
+      "name": "Egged bus 841 bombing",
+      "location": "Hadera",
+      "city": "Hadera",
+      "coordinates": [
+        32.434,
+        34.9196
+      ],
+      "killed": 14,
+      "wounded": 40,
+      "type": "Car Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>14 MURDERED.</strong> Islamic Jihad car bomb detonated alongside bus. <strong>Bus torn apart.</strong> 40 wounded, many seriously."
+    },
+    {
+      "id": 88,
+      "date": "2002-10-27",
+      "name": "Ariel Junction bombing",
+      "location": "Ariel Junction",
+      "city": "Ariel Junction",
+      "coordinates": [
+        32.1058,
+        35.1731
+      ],
+      "killed": 3,
+      "wounded": 14,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>3 murdered at gas station.</strong> Islamic Jihad bomber targeted motorists."
+    },
+    {
+      "id": 89,
+      "date": "2002-11-04",
+      "name": "Kfar Saba mall bombing",
+      "location": "Kfar Saba",
+      "city": "Kfar Saba",
+      "coordinates": [
+        32.178,
+        34.9078
+      ],
+      "killed": 2,
+      "wounded": 70,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>2 murdered, 70 wounded at mall.</strong> Islamic Jihad bomber struck shopping center."
+    },
+    {
+      "id": 90,
+      "date": "2002-11-21",
+      "name": "Kiryat Menachem bus bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 11,
+      "wounded": 50,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>11 MURDERED on morning bus.</strong> Hamas bomber targeted commuters. <strong>A mother taking her children to kindergarten was killed.</strong>"
+    },
+    {
+      "id": 91,
+      "date": "2002-11-28",
+      "name": "Beit She'an attack",
+      "location": "Beit She'an",
+      "city": "Beit She'an",
+      "coordinates": [
+        32.5024,
+        35.4977
+      ],
+      "killed": 6,
+      "wounded": 0,
+      "type": "Shooting",
+      "perpetrator": "PFLP",
+      "description": "<strong>6 murdered at Likud primary.</strong> PFLP terrorists opened fire on voters. <strong>Democracy itself was the target.</strong>"
+    },
+    {
+      "id": 92,
+      "date": "2003-01-05",
+      "name": "Tel Aviv Central Bus Station massacre",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 23,
+      "wounded": 107,
+      "type": "Double Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>23 MURDERED in double bombing.</strong> Two Fatah bombers detonated simultaneously in the crowded bus station area. <strong>Foreign workers, including Romanians and Chinese, among the dead.</strong> Bodies scattered across streets."
+    },
+    {
+      "id": 93,
+      "date": "2003-03-05",
+      "name": "Bus No. 37 bombing",
+      "location": "Haifa",
+      "city": "Haifa",
+      "coordinates": [
+        32.794,
+        34.9896
+      ],
+      "killed": 17,
+      "wounded": 53,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>17 MURDERED on bus.</strong> Hamas bomber targeted high school students. <strong>Entire groups of friends killed together.</strong> Bus was carrying students home from school."
+    },
+    {
+      "id": 94,
+      "date": "2003-03-30",
+      "name": "London Cafe bombing",
+      "location": "Netanya",
+      "city": "Netanya",
+      "coordinates": [
+        32.3215,
+        34.8532
+      ],
+      "killed": 0,
+      "wounded": 59,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>59 wounded at cafe.</strong> Islamic Jihad bomber targeted Saturday night crowd. Many sustained permanent injuries."
+    },
+    {
+      "id": 95,
+      "date": "2003-04-24",
+      "name": "Kfar Saba train station bombing",
+      "location": "Kfar Saba",
+      "city": "Kfar Saba",
+      "coordinates": [
+        32.178,
+        34.9078
+      ],
+      "killed": 1,
+      "wounded": 13,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB/Hamas",
+      "description": "<strong>Security guard murdered protecting commuters.</strong> He died stopping the bomber from entering the crowded station."
+    },
+    {
+      "id": 96,
+      "date": "2003-04-30",
+      "name": "Mike's Place bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 3,
+      "wounded": 50,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>3 murdered at beachfront bar.</strong> British citizen suicide bombers targeted Tel Aviv nightlife. <strong>Young people enjoying the evening killed.</strong>"
+    },
+    {
+      "id": 97,
+      "date": "2003-05-17",
+      "name": "Hebron road attack",
+      "location": "Hebron",
+      "city": "Hebron",
+      "coordinates": [
+        31.5326,
+        35.0998
+      ],
+      "killed": 2,
+      "wounded": 0,
+      "type": "Shooting",
+      "perpetrator": "PIJ",
+      "description": "<strong>Husband and wife murdered.</strong> Couple shot dead in their vehicle."
+    },
+    {
+      "id": 98,
+      "date": "2003-05-18",
+      "name": "Jerusalem bus bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 7,
+      "wounded": 20,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>7 murdered on morning bus.</strong> Hamas bomber disguised as religious Jew. <strong>Victims included a young bride-to-be.</strong>"
+    },
+    {
+      "id": 99,
+      "date": "2003-05-19",
+      "name": "Afula mall bombing",
+      "location": "Afula",
+      "city": "Afula",
+      "coordinates": [
+        32.6074,
+        35.2894
+      ],
+      "killed": 3,
+      "wounded": 70,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ/AAMB",
+      "description": "<strong>3 murdered by female bomber.</strong> Woman bomber struck mall entrance. <strong>A 16-year-old girl among the dead.</strong>"
+    },
+    {
+      "id": 100,
+      "date": "2003-06-11",
+      "name": "Bus No. 14A bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 17,
+      "wounded": 100,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>17 MURDERED on bus.</strong> Hamas bomber dressed as ultra-Orthodox Jew detonated on packed bus on Jaffa Road. <strong>Bodies thrown from the bus.</strong> 100 wounded."
+    },
+    {
+      "id": 101,
+      "date": "2003-06-19",
+      "name": "Sde Trumot attack",
+      "location": "Sde Trumot",
+      "city": "Sde Trumot",
+      "coordinates": [
+        32.439374,
+        35.487563
+      ],
+      "killed": 1,
+      "wounded": 0,
+      "type": "Shooting",
+      "perpetrator": "PIJ",
+      "description": "<strong>Teenage girl murdered.</strong> 17-year-old killed in kibbutz attack."
+    },
+    {
+      "id": 102,
+      "date": "2003-07-07",
+      "name": "Kfar Yavetz attack",
+      "location": "Kfar Yavetz",
+      "city": "Kfar Yavetz",
+      "coordinates": [
+        32.2738189,
+        34.966859
+      ],
+      "killed": 1,
+      "wounded": 3,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>Grandmother murdered in her home.</strong> Bomber invaded home. Elderly woman killed protecting her family."
+    },
+    {
+      "id": 103,
+      "date": "2003-08-12",
+      "name": "Ariel and Rosh HaAyin bombings",
+      "location": "Ariel",
+      "city": "Ariel",
+      "coordinates": [
+        32.1058,
+        35.1731
+      ],
+      "killed": 2,
+      "wounded": 10,
+      "type": "Double Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>2 murdered in coordinated attacks.</strong> Hamas struck two locations simultaneously."
+    },
+    {
+      "id": 104,
+      "date": "2003-08-19",
+      "name": "Bus No. 2 bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 23,
+      "wounded": 136,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>23 MURDERED INCLUDING 7 CHILDREN.</strong> Hamas bomber targeted bus full of families returning from prayers at the Western Wall. <strong>Parents watched their children die. Entire families wiped out.</strong> Youngest victim was an infant. 136 wounded."
+    },
+    {
+      "id": 105,
+      "date": "2003-09-09",
+      "name": "Cafe Hillel bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 7,
+      "wounded": 50,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>7 murdered including Dr. David Applebaum and his daughter Nava.</strong> Father and daughter killed night before her wedding. <strong>She was to be married the next day.</strong> Her wedding dress became her burial shroud."
+    },
+    {
+      "id": 106,
+      "date": "2003-09-09",
+      "name": "Tzrifin base bombing",
+      "location": "Tzrifin",
+      "city": "Tzrifin",
+      "coordinates": [
+        31.9591447,
+        34.8411358
+      ],
+      "killed": 9,
+      "wounded": 30,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>9 soldiers murdered.</strong> Hamas bomber struck military base entrance. Young soldiers killed at beginning of their service."
+    },
+    {
+      "id": 107,
+      "date": "2003-10-04",
+      "name": "Maxim restaurant bombing",
+      "location": "Haifa",
+      "city": "Haifa",
+      "coordinates": [
+        32.794,
+        34.9896
+      ],
+      "killed": 21,
+      "wounded": 60,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>21 MURDERED INCLUDING 4 CHILDREN.</strong> Female Islamic Jihad bomber struck popular Arab-Jewish restaurant. <strong>3 generations of two families wiped out.</strong> Jews and Arabs killed together. A baby was among the victims."
+    },
+    {
+      "id": 108,
+      "date": "2003-10-15",
+      "name": "Erez Crossing bombing",
+      "location": "Erez Crossing",
+      "city": "Erez Crossing",
+      "coordinates": [
+        31.5333,
+        34.55
+      ],
+      "killed": 3,
+      "wounded": 0,
+      "type": "Suicide Bombing",
+      "perpetrator": "Unknown",
+      "description": "<strong>3 Americans murdered.</strong> Bombing targeted U.S. diplomatic security convoy. American security personnel killed."
+    },
+    {
+      "id": 109,
+      "date": "2003-12-25",
+      "name": "Petah Tikva bus station bombing",
+      "location": "Petah Tikva",
+      "city": "Petah Tikva",
+      "coordinates": [
+        32.0841,
+        34.8878
+      ],
+      "killed": 4,
+      "wounded": 20,
+      "type": "Suicide Bombing",
+      "perpetrator": "PFLP",
+      "description": "<strong>4 murdered on Christmas Day.</strong> PFLP bomber struck bus station. <strong>Foreign workers among the dead.</strong>"
+    },
+    {
+      "id": 110,
+      "date": "2004-01-14",
+      "name": "Erez Crossing attack",
+      "location": "Erez Crossing",
+      "city": "Erez Crossing",
+      "coordinates": [
+        31.5333,
+        34.55
+      ],
+      "killed": 4,
+      "wounded": 10,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas/AAMB",
+      "description": "<strong>4 murdered by first female Hamas bomber.</strong> Mother of two children blew herself up. <strong>She left two young children orphaned to murder strangers.</strong>"
+    },
+    {
+      "id": 111,
+      "date": "2004-01-29",
+      "name": "Bus No. 19 bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 11,
+      "wounded": 50,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>11 MURDERED near Prime Minister's residence.</strong> Fatah bomber targeted bus on Aza Street. <strong>Among the dead: a father and son riding together.</strong>"
+    },
+    {
+      "id": 112,
+      "date": "2004-02-22",
+      "name": "Liberty Bell Park bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 8,
+      "wounded": 60,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>8 MURDERED on morning bus.</strong> Fatah bomber struck during rush hour. <strong>High school students among the dead.</strong>"
+    },
+    {
+      "id": 113,
+      "date": "2004-03-14",
+      "name": "Ashdod Port bombing",
+      "location": "Ashdod",
+      "city": "Ashdod",
+      "coordinates": [
+        31.8044,
+        34.6553
+      ],
+      "killed": 10,
+      "wounded": 16,
+      "type": "Double Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>10 MURDERED in double suicide attack.</strong> Two Hamas bombers infiltrated port hidden in cargo container. <strong>Workers killed at their jobs.</strong> Port shut down for days."
+    },
+    {
+      "id": 114,
+      "date": "2004-08-31",
+      "name": "Beersheba bus bombings",
+      "location": "Beersheba",
+      "city": "Beersheba",
+      "coordinates": [
+        31.2518,
+        34.7913
+      ],
+      "killed": 16,
+      "wounded": 100,
+      "type": "Double Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>16 MURDERED in simultaneous bombings.</strong> Two Hamas bombers struck two buses at the same time. <strong>A mother and her two children killed.</strong> Blood ran down the streets of Beersheba."
+    },
+    {
+      "id": 115,
+      "date": "2004-09-22",
+      "name": "French Hill bus bombing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 2,
+      "wounded": 20,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas",
+      "description": "<strong>2 young women murdered.</strong> Hamas bomber targeted commuter bus."
+    },
+    {
+      "id": 116,
+      "date": "2004-10-07",
+      "name": "Taba bombings",
+      "location": "Taba",
+      "city": "Taba",
+      "coordinates": [
+        31.7342777,
+        35.2314186
+      ],
+      "killed": 34,
+      "wounded": 171,
+      "type": "Bombing",
+      "perpetrator": "Unknown",
+      "description": "<strong>34 MURDERED including Israeli tourists.</strong> Massive truck bomb at Taba Hilton during Jewish holiday. <strong>Families celebrating holiday killed.</strong> Hotel partially collapsed."
+    },
+    {
+      "id": 117,
+      "date": "2004-11-01",
+      "name": "Carmel Market bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 3,
+      "wounded": 30,
+      "type": "Suicide Bombing",
+      "perpetrator": "PFLP",
+      "description": "<strong>3 murdered at outdoor market.</strong> PFLP bomber struck crowded Tel Aviv market. <strong>A 16-year-old boy among the dead.</strong>"
+    },
+    {
+      "id": 118,
+      "date": "2005-01-13",
+      "name": "Karni Crossing attack",
+      "location": "Karni Crossing",
+      "city": "Karni Crossing",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 6,
+      "wounded": 5,
+      "type": "Bombing",
+      "perpetrator": "Hamas/AAMB",
+      "description": "<strong>6 workers murdered.</strong> Terrorists exploded truck bomb and then opened fire. <strong>Workers at the crossing killed.</strong>"
+    },
+    {
+      "id": 119,
+      "date": "2005-02-25",
+      "name": "Stage Club bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 5,
+      "wounded": 50,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>5 murdered outside nightclub.</strong> Islamic Jihad bomber targeted young people on Friday night. <strong>Victims were waiting in line to enter.</strong>"
+    },
+    {
+      "id": 120,
+      "date": "2005-07-12",
+      "name": "HaSharon Mall bombing",
+      "location": "Netanya",
+      "city": "Netanya",
+      "coordinates": [
+        32.3215,
+        34.8532
+      ],
+      "killed": 5,
+      "wounded": 90,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>5 murdered at mall.</strong> Islamic Jihad bomber struck shopping center entrance. <strong>2 teenage girls among the dead.</strong> 90 wounded."
+    },
+    {
+      "id": 121,
+      "date": "2005-08-28",
+      "name": "Beersheba bus station bombing",
+      "location": "Beersheba",
+      "city": "Beersheba",
+      "coordinates": [
+        31.2518,
+        34.7913
+      ],
+      "killed": 0,
+      "wounded": 50,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>50 wounded.</strong> Islamic Jihad bomber partially detonated at bus station. Many sustained permanent injuries."
+    },
+    {
+      "id": 122,
+      "date": "2005-10-26",
+      "name": "Hadera market bombing",
+      "location": "Hadera",
+      "city": "Hadera",
+      "coordinates": [
+        32.434,
+        34.9196
+      ],
+      "killed": 7,
+      "wounded": 55,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>7 murdered at falafel stand.</strong> Islamic Jihad bomber struck crowds at outdoor market. <strong>Elderly shoppers among the dead.</strong>"
+    },
+    {
+      "id": 123,
+      "date": "2005-12-05",
+      "name": "Netanya mall bombing",
+      "location": "Netanya",
+      "city": "Netanya",
+      "coordinates": [
+        32.3215,
+        34.8532
+      ],
+      "killed": 5,
+      "wounded": 40,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>5 murdered at mall entrance.</strong> Islamic Jihad bomber targeted pre-holiday shoppers. <strong>A security guard killed trying to stop the bomber.</strong>"
+    },
+    {
+      "id": 124,
+      "date": "2006-01-19",
+      "name": "Tel Aviv Old Central Bus Station",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 0,
+      "wounded": 31,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>31 wounded.</strong> Islamic Jihad bomber partially detonated near bus station. Many seriously injured."
+    },
+    {
+      "id": 125,
+      "date": "2006-03-30",
+      "name": "Kedumim attack",
+      "location": "Kedumim",
+      "city": "Kedumim",
+      "coordinates": [
+        32.0546193,
+        34.752128
+      ],
+      "killed": 4,
+      "wounded": 0,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB",
+      "description": "<strong>4 murdered at Passover.</strong> Fatah bomber targeted vehicle at settlement. <strong>Attack occurred during Jewish holiday.</strong>"
+    },
+    {
+      "id": 126,
+      "date": "2006-04-17",
+      "name": "Rosh Ha'ir restaurant bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 11,
+      "wounded": 70,
+      "type": "Suicide Bombing",
+      "perpetrator": "PIJ",
+      "description": "<strong>11 MURDERED at restaurant.</strong> Islamic Jihad bomber struck during Passover holiday. <strong>Families celebrating holiday killed.</strong> Last major suicide bombing before security fence completion."
+    },
+    {
+      "id": 127,
+      "date": "2008-02-04",
+      "name": "Dimona bombing",
+      "location": "Dimona",
+      "city": "Dimona",
+      "coordinates": [
+        31.07,
+        35.0333
+      ],
+      "killed": 1,
+      "wounded": 11,
+      "type": "Suicide Bombing",
+      "perpetrator": "AAMB/Hamas",
+      "description": "<strong>First suicide bombing in 2 years.</strong> Bomber struck shopping center. <strong>A 73-year-old woman murdered.</strong> Second bomber shot before detonating."
+    },
+    {
+      "id": 128,
+      "date": "2008-03-06",
+      "name": "Mercaz HaRav massacre",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 8,
+      "wounded": 11,
+      "type": "Shooting",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>8 YESHIVA STUDENTS MURDERED.</strong> Gunman entered prestigious religious school and opened fire on students in library. <strong>Young men aged 15-26 killed while studying Torah.</strong> Students were shot at point-blank range."
+    },
+    {
+      "id": 129,
+      "date": "2008-07-02",
+      "name": "Jerusalem bulldozer attack",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 3,
+      "wounded": 30,
+      "type": "Vehicle Ramming",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>3 murdered including infant.</strong> Terrorist drove bulldozer into buses and cars on Jaffa Road. <strong>A 6-month-old baby killed.</strong> 30 wounded."
+    },
+    {
+      "id": 130,
+      "date": "2008-07-22",
+      "name": "Jerusalem bulldozer attack 2",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 0,
+      "wounded": 16,
+      "type": "Vehicle Ramming",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>Second bulldozer attack in 3 weeks.</strong> Copycat attack wounded 16."
+    },
+    {
+      "id": 131,
+      "date": "2008-09-22",
+      "name": "Jerusalem car attack",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 0,
+      "wounded": 19,
+      "type": "Vehicle Ramming",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>19 wounded in ramming attack.</strong> Terrorist drove car into crowd near Old City. Soldiers among the wounded."
+    },
+    {
+      "id": 132,
+      "date": "2011-03-11",
+      "name": "Itamar attack",
+      "location": "Itamar",
+      "city": "Itamar",
+      "coordinates": [
+        32.1939,
+        35.3064
+      ],
+      "killed": 5,
+      "wounded": 0,
+      "type": "Stabbing",
+      "perpetrator": "Hamas",
+      "description": "<strong>ENTIRE FAMILY SLAUGHTERED IN THEIR BEDS.</strong> Two Hamas terrorists infiltrated a home and murdered the Fogel family. <strong>Father Udi, mother Ruth, and three children: Yoav (11), Elad (4), and baby Hadas (3 months old).</strong> The baby was decapitated in her crib. Killers drank coffee before leaving. <strong>12-year-old Tamar found her murdered family when she returned home.</strong>"
+    },
+    {
+      "id": 133,
+      "date": "2011-08-18",
+      "name": "Eilat highway attack",
+      "location": "Eilat",
+      "city": "Eilat",
+      "coordinates": [
+        29.5577,
+        34.9519
+      ],
+      "killed": 8,
+      "wounded": 31,
+      "type": "Shooting",
+      "perpetrator": "PRC",
+      "description": "<strong>8 murdered in coordinated terror attack.</strong> Multiple attacks on buses and cars near Egyptian border. <strong>Civilians and soldiers ambushed on highway.</strong> Rockets fired at Beersheba simultaneously."
+    },
+    {
+      "id": 134,
+      "date": "2012-11-21",
+      "name": "Bus No. 40 bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 0,
+      "wounded": 28,
+      "type": "Bombing",
+      "perpetrator": "Unknown",
+      "description": "<strong>28 wounded in bus bombing.</strong> Bomb exploded on bus near Defense Ministry during Operation Pillar of Defense. Return of suicide bombings to Tel Aviv after years."
+    },
+    {
+      "id": 135,
+      "date": "2014-11-18",
+      "name": "Har Nof synagogue massacre",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 6,
+      "wounded": 7,
+      "type": "Stabbing/Shooting",
+      "perpetrator": "PFLP",
+      "description": "<strong>5 RABBIS BUTCHERED WITH AXES AND MEAT CLEAVERS DURING MORNING PRAYERS.</strong> Two PFLP terrorists entered synagogue and attacked worshippers wrapped in prayer shawls. <strong>Men were hacked to death while praying.</strong> Blood covered the holy books. A Druze police officer murdered responding to attack. <strong>Victims included 3 Americans and a British rabbi.</strong>"
+    },
+    {
+      "id": 136,
+      "date": "2015-10-01",
+      "name": "Nablus Gate shooting",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 2,
+      "wounded": 2,
+      "type": "Shooting",
+      "perpetrator": "Hamas",
+      "description": "<strong>PARENTS MURDERED IN FRONT OF THEIR 4 CHILDREN.</strong> Beginning of the 'Knife Intifada'. Eitam and Na'ama Henkin were shot dead while driving. <strong>Their children aged 4 months to 9 years watched their parents die.</strong> Killers approached the car and shot them at point-blank range."
+    },
+    {
+      "id": 137,
+      "date": "2015-10-03",
+      "name": "Old City stabbing",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 2,
+      "wounded": 2,
+      "type": "Stabbing",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>2 murdered in Old City.</strong> Rabbi Nehemia Lavi rushed to help and was stabbed to death. Aharon Banita murdered in front of his wife and 2-year-old son. <strong>The toddler was covered in his father's blood.</strong>"
+    },
+    {
+      "id": 138,
+      "date": "2015-10-09",
+      "name": "Jerusalem attacks",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 2,
+      "wounded": 6,
+      "type": "Multiple",
+      "perpetrator": "Lone attackers",
+      "description": "<strong>2 murdered, 6 wounded in multiple attacks.</strong> Wave of stabbings across Jerusalem. <strong>An elderly woman among the victims.</strong>"
+    },
+    {
+      "id": 139,
+      "date": "2015-10-13",
+      "name": "Jerusalem bus attacks",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 3,
+      "wounded": 20,
+      "type": "Stabbing/Shooting",
+      "perpetrator": "Lone attackers",
+      "description": "<strong>3 murdered on buses.</strong> Two terrorists attacked passengers on buses simultaneously. <strong>Passengers stabbed in their seats.</strong> One terrorist shot passengers then attacked with a meat cleaver."
+    },
+    {
+      "id": 140,
+      "date": "2015-11-19",
+      "name": "South Tel Aviv stabbing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 2,
+      "wounded": 2,
+      "type": "Stabbing",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>2 murdered at workplace.</strong> Terrorist stabbed people in office building. <strong>American student among the dead.</strong>"
+    },
+    {
+      "id": 141,
+      "date": "2016-01-01",
+      "name": "Dizengoff Street shooting",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 3,
+      "wounded": 5,
+      "type": "Shooting",
+      "perpetrator": "Arab Israeli",
+      "description": "<strong>3 murdered at New Year's celebration.</strong> Terrorist opened fire at a pub on busy Dizengoff Street. <strong>Young people celebrating were gunned down.</strong> Killer evaded capture for a week."
+    },
+    {
+      "id": 142,
+      "date": "2016-03-08",
+      "name": "Jaffa Port stabbing",
+      "location": "Jaffa",
+      "city": "Jaffa",
+      "coordinates": [
+        32.05,
+        34.75
+      ],
+      "killed": 1,
+      "wounded": 11,
+      "type": "Stabbing",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>American tourist murdered.</strong> Taylor Force, 29, was stabbed to death while visiting Israel. <strong>He was a West Point graduate and veteran.</strong> Attack led to US Taylor Force Act cutting PA funding."
+    },
+    {
+      "id": 143,
+      "date": "2016-06-08",
+      "name": "Sarona Market shooting",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 4,
+      "wounded": 16,
+      "type": "Shooting",
+      "perpetrator": "Lone attackers",
+      "description": "<strong>4 murdered at popular market.</strong> Two Palestinian gunmen dressed in suits opened fire at crowded Sarona Market. <strong>Families eating dinner were targeted.</strong> Killers shot people at close range."
+    },
+    {
+      "id": 144,
+      "date": "2016-07-01",
+      "name": "Kiryat Arba stabbing",
+      "location": "Kiryat Arba",
+      "city": "Kiryat Arba",
+      "coordinates": [
+        31.5244,
+        35.1197
+      ],
+      "killed": 1,
+      "wounded": 0,
+      "type": "Stabbing",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>13-YEAR-OLD AMERICAN GIRL MURDERED IN HER BED.</strong> Hallel Yaffa Ariel was stabbed to death while sleeping. <strong>Terrorist entered through her bedroom window and killed her as she slept.</strong> She was 13 years old, the same age as her killer."
+    },
+    {
+      "id": 145,
+      "date": "2017-01-08",
+      "name": "Jerusalem truck attack",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 4,
+      "wounded": 17,
+      "type": "Vehicle Ramming",
+      "perpetrator": "ISIS supporter",
+      "description": "<strong>4 SOLDIERS MURDERED.</strong> ISIS-inspired terrorist drove truck into group of soldiers at Armon HaNatziv promenade. <strong>All victims were young cadets aged 20-22.</strong> Truck reversed to run over bodies again."
+    },
+    {
+      "id": 146,
+      "date": "2017-07-14",
+      "name": "Temple Mount shooting",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 2,
+      "wounded": 1,
+      "type": "Shooting",
+      "perpetrator": "Arab Israeli",
+      "description": "<strong>2 Druze police officers murdered.</strong> Three Israeli Arab terrorists opened fire at Temple Mount entrance. <strong>Haiel Sitawe, 30, and Kamil Shnaan, 22, were killed protecting Jerusalem's holy site.</strong>"
+    },
+    {
+      "id": 147,
+      "date": "2017-07-21",
+      "name": "Halamish stabbing",
+      "location": "Halamish",
+      "city": "Halamish",
+      "coordinates": [
+        31.2597525,
+        35.2030797
+      ],
+      "killed": 3,
+      "wounded": 1,
+      "type": "Stabbing",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>3 GENERATIONS OF FAMILY MURDERED AT SHABBAT DINNER.</strong> Terrorist entered home during Friday night dinner. <strong>Yosef Salomon, 70, his daughter Chaya, 46, and son Elad, 36, were stabbed to death.</strong> Grandmother survived by hiding in bathroom. The family was celebrating birth of grandchild."
+    },
+    {
+      "id": 148,
+      "date": "2017-09-26",
+      "name": "Har Adar shooting",
+      "location": "Har Adar",
+      "city": "Har Adar",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 3,
+      "wounded": 1,
+      "type": "Shooting",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>3 security guards murdered.</strong> Terrorist with work permit opened fire at community entrance. <strong>Killed men who knew him and let him enter daily for work.</strong>"
+    },
+    {
+      "id": 149,
+      "date": "2018-01-09",
+      "name": "Havat Gilad shooting",
+      "location": "Nablus area",
+      "city": "Nablus area",
+      "coordinates": [
+        32.2211,
+        35.2544
+      ],
+      "killed": 1,
+      "wounded": 2,
+      "type": "Shooting",
+      "perpetrator": "Hamas",
+      "description": "<strong>Rabbi and father of 6 murdered.</strong> Raziel Shevach, 35, was shot in drive-by attack while driving home. <strong>Left behind a widow and 6 children.</strong>"
+    },
+    {
+      "id": 150,
+      "date": "2018-03-18",
+      "name": "Ariel Junction attack",
+      "location": "Ariel Junction",
+      "city": "Ariel Junction",
+      "coordinates": [
+        32.1058,
+        35.1731
+      ],
+      "killed": 0,
+      "wounded": 2,
+      "type": "Stabbing/Car Ramming",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>2 wounded in combined attack.</strong> Terrorist rammed car into pedestrians then stabbed soldier."
+    },
+    {
+      "id": 151,
+      "date": "2019-03-17",
+      "name": "Ariel Junction shooting",
+      "location": "Ariel Junction",
+      "city": "Ariel Junction",
+      "coordinates": [
+        32.1058,
+        35.1731
+      ],
+      "killed": 2,
+      "wounded": 2,
+      "type": "Shooting/Stabbing",
+      "perpetrator": "Hamas",
+      "description": "<strong>2 murdered including soldier.</strong> Hamas terrorist grabbed soldier's weapon and opened fire. <strong>A 19-year-old soldier and a 47-year-old rabbi were killed.</strong>"
+    },
+    {
+      "id": 152,
+      "date": "2019-08-08",
+      "name": "Dolev spring bombing",
+      "location": "Dolev",
+      "city": "Dolev",
+      "coordinates": [
+        32.0078358,
+        34.8240361
+      ],
+      "killed": 1,
+      "wounded": 2,
+      "type": "Bombing",
+      "perpetrator": "PFLP",
+      "description": "<strong>17-YEAR-OLD GIRL MURDERED.</strong> PFLP planted IED at natural spring. Rina Shnerb was killed when bomb exploded. <strong>She was hiking with her father and brother, who were seriously wounded.</strong> Her father is a rabbi."
+    },
+    {
+      "id": 153,
+      "date": "2022-03-22",
+      "name": "Beersheba attack",
+      "location": "Beersheba",
+      "city": "Beersheba",
+      "coordinates": [
+        31.2518,
+        34.7913
+      ],
+      "killed": 4,
+      "wounded": 2,
+      "type": "Stabbing/Vehicle Ramming",
+      "perpetrator": "ISIS supporter",
+      "description": "<strong>4 MURDERED in ISIS-inspired attack.</strong> Bedouin terrorist rammed car into cyclist, then stabbed shoppers at mall. <strong>A mother shopping with her daughter was killed.</strong> Terrorist killed people randomly on the street."
+    },
+    {
+      "id": 154,
+      "date": "2022-03-27",
+      "name": "Hadera shooting",
+      "location": "Hadera",
+      "city": "Hadera",
+      "coordinates": [
+        32.434,
+        34.9196
+      ],
+      "killed": 2,
+      "wounded": 12,
+      "type": "Shooting",
+      "perpetrator": "ISIS",
+      "description": "<strong>2 Border Police officers murdered.</strong> Two ISIS-affiliated gunmen opened fire on busy street. <strong>Officers Yezen Falah, 19, and Shirel Abukarat, 19, were killed.</strong> Attack occurred during dinner with families nearby."
+    },
+    {
+      "id": 155,
+      "date": "2022-03-29",
+      "name": "Bnei Brak shooting",
+      "location": "Bnei Brak",
+      "city": "Bnei Brak",
+      "coordinates": [
+        32.0833,
+        34.8333
+      ],
+      "killed": 5,
+      "wounded": 0,
+      "type": "Shooting",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>5 MURDERED in ultra-Orthodox city.</strong> Terrorist with M-16 went street to street shooting people. <strong>Victims included a father walking with his 2-year-old son.</strong> A Ukrainian refugee who survived war was killed."
+    },
+    {
+      "id": 156,
+      "date": "2022-04-07",
+      "name": "Dizengoff Street shooting",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 3,
+      "wounded": 12,
+      "type": "Shooting",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>3 murdered at bars on Dizengoff Street.</strong> Terrorist opened fire on people enjoying Thursday night out. <strong>Young friends killed at outdoor tables.</strong> Massive manhunt followed."
+    },
+    {
+      "id": 157,
+      "date": "2022-05-05",
+      "name": "Elad axe attack",
+      "location": "Elad",
+      "city": "Elad",
+      "coordinates": [
+        32.0525,
+        34.9508
+      ],
+      "killed": 3,
+      "wounded": 4,
+      "type": "Stabbing/Axe Attack",
+      "perpetrator": "Lone attackers",
+      "description": "<strong>3 FATHERS MURDERED WITH AXES ON INDEPENDENCE DAY.</strong> Two terrorists attacked people in a park during holiday celebrations. <strong>All victims were fathers. Yonatan Havakuk, 44, left behind 5 children. Boaz Gol, 49, left behind 5 children. Oren Ben Yiftach, 35, left behind 6 children.</strong> 16 children orphaned."
+    },
+    {
+      "id": 158,
+      "date": "2023-01-27",
+      "name": "Neve Ya'akov shooting",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 7,
+      "wounded": 3,
+      "type": "Shooting",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>7 MURDERED outside synagogue on Shabbat.</strong> 21-year-old terrorist opened fire on worshippers leaving Friday night prayers. <strong>Victims included elderly congregants and young residents.</strong> Deadliest attack in Jerusalem in years."
+    },
+    {
+      "id": 159,
+      "date": "2023-01-28",
+      "name": "Ir David shooting",
+      "location": "Jerusalem",
+      "city": "Jerusalem",
+      "coordinates": [
+        31.7683,
+        35.2137
+      ],
+      "killed": 0,
+      "wounded": 2,
+      "type": "Shooting",
+      "perpetrator": "Lone attacker (13 years old)",
+      "description": "<strong>13-year-old terrorist opened fire.</strong> Child shooter wounded father and son near Old City. <strong>Youngest terrorist in recent history.</strong>"
+    },
+    {
+      "id": 160,
+      "date": "2023-02-26",
+      "name": "Hawara shooting",
+      "location": "Hawara",
+      "city": "Hawara",
+      "coordinates": [
+        32.1667,
+        35.2667
+      ],
+      "killed": 2,
+      "wounded": 0,
+      "type": "Shooting",
+      "perpetrator": "Hamas",
+      "description": "<strong>TWO BROTHERS MURDERED TOGETHER.</strong> Hillel, 21, and Yagel Yaniv, 19, were shot dead in their car. <strong>Brothers driving together were ambushed.</strong> Parents lost both sons in seconds."
+    },
+    {
+      "id": 161,
+      "date": "2023-03-09",
+      "name": "Dizengoff Street shooting",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 0,
+      "wounded": 7,
+      "type": "Shooting",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>7 wounded in shooting attack.</strong> Terrorist opened fire on popular street. <strong>Young people enjoying evening wounded.</strong>"
+    },
+    {
+      "id": 162,
+      "date": "2023-04-07",
+      "name": "Tel Aviv promenade attack",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 1,
+      "wounded": 5,
+      "type": "Vehicle Ramming",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>Italian tourist murdered.</strong> Terrorist drove car into pedestrians on beachfront promenade. <strong>Alessandro Parini, 35, was killed while touring Israel.</strong>"
+    },
+    {
+      "id": 163,
+      "date": "2023-10-07",
+      "name": "Nova Music Festival massacre",
+      "location": "Re'im",
+      "city": "Re'im",
+      "coordinates": [
+        31.3833,
+        34.45
+      ],
+      "killed": 364,
+      "wounded": 200,
+      "type": "Mass Shooting/Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>364 YOUNG PEOPLE SLAUGHTERED AT PEACE FESTIVAL.</strong> Hamas terrorists arrived at sunrise and hunted down revelers for hours. <strong>Women were raped before being murdered. Bodies mutilated.</strong> Young people were executed while hiding in bushes and bomb shelters. Bodies burned beyond recognition. <strong>Many were tortured. Dozens kidnapped to Gaza.</strong> The deadliest single attack on civilians in Israel's history."
+    },
+    {
+      "id": 164,
+      "date": "2023-10-07",
+      "name": "Kibbutz Be'eri massacre",
+      "location": "Be'eri",
+      "city": "Be'eri",
+      "coordinates": [
+        31.4333,
+        34.4833
+      ],
+      "killed": 130,
+      "wounded": 50,
+      "type": "Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>130 RESIDENTS MASSACRED - 10% OF THE COMMUNITY.</strong> Hamas went house to house executing families. <strong>Babies burned alive. Elderly couples murdered in their beds.</strong> Terrorists tortured victims for hours. Women were raped and mutilated. Hostages taken to Gaza. <strong>Entire families wiped out.</strong> Bodies found bound and burned."
+    },
+    {
+      "id": 165,
+      "date": "2023-10-07",
+      "name": "Kibbutz Kfar Aza massacre",
+      "location": "Kfar Aza",
+      "city": "Kfar Aza",
+      "coordinates": [
+        31.4833,
+        34.4333
+      ],
+      "killed": 64,
+      "wounded": 30,
+      "type": "Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>64 MURDERED INCLUDING BABIES.</strong> Hamas terrorists invaded homes and executed families. <strong>Infants were beheaded. Parents murdered shielding their children.</strong> First responders found bodies of babies and children. <strong>Houses burned with families inside.</strong> Dozens kidnapped."
+    },
+    {
+      "id": 166,
+      "date": "2023-10-07",
+      "name": "Kibbutz Nir Oz massacre",
+      "location": "Nir Oz",
+      "city": "Nir Oz",
+      "coordinates": [
+        31.3667,
+        34.4167
+      ],
+      "killed": 46,
+      "wounded": 15,
+      "type": "Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>QUARTER OF THE KIBBUTZ KILLED OR KIDNAPPED.</strong> 46 murdered, 79 taken hostage - from a community of 400. <strong>Entire families disappeared.</strong> Bodies burned in their homes. <strong>Holocaust survivors among the murdered and kidnapped.</strong> The community essentially destroyed."
+    },
+    {
+      "id": 167,
+      "date": "2023-10-07",
+      "name": "Sderot massacre",
+      "location": "Sderot",
+      "city": "Sderot",
+      "coordinates": [
+        31.5167,
+        34.5917
+      ],
+      "killed": 50,
+      "wounded": 40,
+      "type": "Mass Shooting",
+      "perpetrator": "Hamas",
+      "description": "<strong>50 MURDERED in city streets.</strong> Hamas terrorists roamed the city executing civilians. <strong>Police station overrun.</strong> Officers murdered defending the city. Civilians shot in their cars and homes. <strong>Bodies left in the streets for hours.</strong>"
+    },
+    {
+      "id": 168,
+      "date": "2023-10-07",
+      "name": "Netiv HaAsara massacre",
+      "location": "Netiv HaAsara",
+      "city": "Netiv HaAsara",
+      "coordinates": [
+        31.5333,
+        34.5167
+      ],
+      "killed": 21,
+      "wounded": 15,
+      "type": "Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>21 MURDERED in small moshav.</strong> Entire families killed in their homes. <strong>A grandmother and granddaughter murdered together.</strong> Terrorists filmed their atrocities."
+    },
+    {
+      "id": 169,
+      "date": "2023-10-07",
+      "name": "Nahal Oz massacre",
+      "location": "Nahal Oz",
+      "city": "Nahal Oz",
+      "coordinates": [
+        31.4833,
+        34.5167
+      ],
+      "killed": 100,
+      "wounded": 30,
+      "type": "Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>100 MURDERED at kibbutz and military base.</strong> Young female lookouts were first to be attacked. <strong>52 soldiers killed, many women.</strong> Observer unit that warned of the attack was overrun. <strong>Bodies of young women found mutilated.</strong>"
+    },
+    {
+      "id": 170,
+      "date": "2023-10-07",
+      "name": "Kissufim massacre",
+      "location": "Kissufim",
+      "city": "Kissufim",
+      "coordinates": [
+        31.3667,
+        34.4
+      ],
+      "killed": 18,
+      "wounded": 10,
+      "type": "Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>18 murdered in kibbutz.</strong> Families killed in their safe rooms. <strong>Residents burned alive when terrorists set houses on fire.</strong>"
+    },
+    {
+      "id": 171,
+      "date": "2023-10-07",
+      "name": "Ein HaShlosha attack",
+      "location": "Ein HaShlosha",
+      "city": "Ein HaShlosha",
+      "coordinates": [
+        31.35,
+        34.4
+      ],
+      "killed": 5,
+      "wounded": 5,
+      "type": "Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>5 murdered including young women.</strong> Terrorists entered kibbutz through tunnels. <strong>Residents shot while trying to flee.</strong>"
+    },
+    {
+      "id": 172,
+      "date": "2023-10-07",
+      "name": "Holit attack",
+      "location": "Holit",
+      "city": "Holit",
+      "coordinates": [
+        31.2167,
+        34.3833
+      ],
+      "killed": 13,
+      "wounded": 5,
+      "type": "Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>13 murdered in small moshav.</strong> Terrorist squad went house to house. <strong>Elderly residents murdered. Some kidnapped to Gaza.</strong>"
+    },
+    {
+      "id": 173,
+      "date": "2023-10-07",
+      "name": "Alumim massacre",
+      "location": "Alumim",
+      "city": "Alumim",
+      "coordinates": [
+        31.4,
+        34.45
+      ],
+      "killed": 17,
+      "wounded": 10,
+      "type": "Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>17 MURDERED - MOSTLY THAI WORKERS.</strong> Foreign workers were hunted down and executed in fields. <strong>Workers from Thailand murdered while working to feed Israel.</strong> Several taken hostage."
+    },
+    {
+      "id": 174,
+      "date": "2023-10-07",
+      "name": "Yakhini massacre",
+      "location": "Yakhini",
+      "city": "Yakhini",
+      "coordinates": [
+        31.25,
+        34.35
+      ],
+      "killed": 7,
+      "wounded": 3,
+      "type": "Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>7 murdered in moshav attack.</strong> Families killed in their homes. <strong>A security guard murdered defending the community.</strong>"
+    },
+    {
+      "id": 175,
+      "date": "2023-10-07",
+      "name": "Nirim attack",
+      "location": "Nirim",
+      "city": "Nirim",
+      "coordinates": [
+        31.3333,
+        34.35
+      ],
+      "killed": 5,
+      "wounded": 5,
+      "type": "Massacre",
+      "perpetrator": "Hamas",
+      "description": "<strong>5 murdered defending kibbutz.</strong> Residents fought for hours waiting for help. <strong>Security team held off terrorists as long as possible.</strong>"
+    },
+    {
+      "id": 176,
+      "date": "2023-10-07",
+      "name": "Zikim attack",
+      "location": "Zikim",
+      "city": "Zikim",
+      "coordinates": [
+        31.5333,
+        34.5333
+      ],
+      "killed": 3,
+      "wounded": 5,
+      "type": "Shooting",
+      "perpetrator": "Hamas",
+      "description": "<strong>3 murdered at beach community.</strong> Hamas landed by sea and attacked. <strong>Soldiers and civilians killed on the beach.</strong>"
+    },
+    {
+      "id": 177,
+      "date": "2024-01-15",
+      "name": "Ra'anana attack",
+      "location": "Ra'anana",
+      "city": "Ra'anana",
+      "coordinates": [
+        32.1841,
+        34.8711
+      ],
+      "killed": 1,
+      "wounded": 18,
+      "type": "Stabbing/Vehicle Ramming",
+      "perpetrator": "Khalil al-Rahman Brigade",
+      "description": "<strong>1 murdered, 18 wounded.</strong> Two Palestinian terrorists drove car into pedestrians then stabbed victims. <strong>Elderly woman murdered.</strong> Attack in upscale central Israel city."
+    },
+    {
+      "id": 178,
+      "date": "2024-02-16",
+      "name": "Kiryat Malakhi shooting",
+      "location": "Kiryat Malakhi",
+      "city": "Kiryat Malakhi",
+      "coordinates": [
+        31.7333,
+        34.75
+      ],
+      "killed": 2,
+      "wounded": 4,
+      "type": "Shooting",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>2 murdered at bus station.</strong> Gunman opened fire at Re'em Junction. <strong>Killed by off-duty soldier who happened to be nearby.</strong>"
+    },
+    {
+      "id": 179,
+      "date": "2024-03-14",
+      "name": "Route 60 shooting",
+      "location": "West Bank",
+      "city": "West Bank",
+      "coordinates": [
+        31.9,
+        35.2
+      ],
+      "killed": 2,
+      "wounded": 5,
+      "type": "Shooting",
+      "perpetrator": "Hamas",
+      "description": "<strong>2 murdered in drive-by shooting.</strong> Hamas terrorists opened fire on vehicles. <strong>Civilians in their cars ambushed.</strong>"
+    },
+    {
+      "id": 180,
+      "date": "2024-08-18",
+      "name": "Lehi Street bombing",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 1,
+      "wounded": 1,
+      "type": "Suicide Bombing",
+      "perpetrator": "Hamas/PIJ",
+      "description": "<strong>RETURN OF SUICIDE BOMBINGS.</strong> Bomber's device detonated prematurely on Tel Aviv street. <strong>Hamas declared it would resume suicide attacks.</strong> First suicide bombing attempt in years."
+    },
+    {
+      "id": 181,
+      "date": "2024-10-01",
+      "name": "Jaffa shooting",
+      "location": "Jaffa",
+      "city": "Jaffa",
+      "coordinates": [
+        32.05,
+        34.75
+      ],
+      "killed": 7,
+      "wounded": 17,
+      "type": "Shooting",
+      "perpetrator": "Hamas",
+      "description": "<strong>7 MURDERED on light rail and street.</strong> Two Hamas terrorists from Hebron opened fire on passengers and pedestrians. <strong>Young people shot at point-blank range.</strong> Attack ended when armed civilian and security guard killed the terrorists."
+    },
+    {
+      "id": 182,
+      "date": "2024-10-06",
+      "name": "Beersheba bus station shooting",
+      "location": "Beersheba",
+      "city": "Beersheba",
+      "coordinates": [
+        31.2518,
+        34.7913
+      ],
+      "killed": 1,
+      "wounded": 13,
+      "type": "Shooting/Stabbing",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>1 murdered, 13 wounded.</strong> Terrorist attacked at central bus station with gun and knife. <strong>Attack on day before October 7 anniversary.</strong>"
+    },
+    {
+      "id": 183,
+      "date": "2024-10-27",
+      "name": "Tel Aviv truck attack",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "coordinates": [
+        32.0853,
+        34.7818
+      ],
+      "killed": 1,
+      "wounded": 35,
+      "type": "Vehicle Ramming",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>1 murdered near Mossad headquarters.</strong> Terrorist drove truck into crowd near Glilot military base. <strong>35 wounded in ramming attack.</strong> Stopped by armed citizens."
+    },
+    {
+      "id": 184,
+      "date": "2025-01-06",
+      "name": "al-Funduq shooting",
+      "location": "al-Funduq",
+      "city": "al-Funduq",
+      "coordinates": [
+        32.1833,
+        35.0667
+      ],
+      "killed": 3,
+      "wounded": 8,
+      "type": "Shooting",
+      "perpetrator": "Palestinian gunmen",
+      "description": "<strong>3 murdered in ambush.</strong> Three Palestinian gunmen opened fire on bus and vehicles. <strong>Civilians shot on their way to work.</strong>"
+    },
+    {
+      "id": 185,
+      "date": "2025-02-20",
+      "name": "Bat Yam bus bombings",
+      "location": "Bat Yam",
+      "city": "Bat Yam",
+      "coordinates": [
+        32.0171,
+        34.7514
+      ],
+      "killed": 0,
+      "wounded": 0,
+      "type": "Bombing",
+      "perpetrator": "Unknown",
+      "description": "<strong>5 BUSES TARGETED WITH BOMBS.</strong> Three buses exploded in Bat Yam. Two more bombs found in Holon before detonation. <strong>Return of coordinated bombing campaign.</strong> Message 'Revenge from Tulkarem' found."
+    },
+    {
+      "id": 186,
+      "date": "2025-02-27",
+      "name": "Karkur Junction attack",
+      "location": "Karkur",
+      "city": "Karkur",
+      "coordinates": [
+        32.5167,
+        34.9667
+      ],
+      "killed": 1,
+      "wounded": 13,
+      "type": "Vehicle Ramming",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>1 murdered, 13 wounded.</strong> Terrorist drove into pedestrians at busy junction. <strong>Shot by police.</strong>"
+    },
+    {
+      "id": 187,
+      "date": "2025-12-26",
+      "name": "Harod Valley attack",
+      "location": "Harod Valley",
+      "city": "Harod Valley",
+      "coordinates": [
+        32.55,
+        35.4
+      ],
+      "killed": 2,
+      "wounded": 2,
+      "type": "Vehicle Ramming/Stabbing",
+      "perpetrator": "Lone attacker",
+      "description": "<strong>2 murdered in combined attack.</strong> Terrorist rammed car into people then stabbed victims in Harod Valley. <strong>Shot and arrested by security forces.</strong>"
+    }
+  ],
+  "attackTypes": [
+    "Ambush",
+    "Bombing",
+    "Bus Attack",
+    "Bus Hijacking",
+    "Car Bombing",
+    "Double Suicide Bombing",
+    "Grenade Attack",
+    "Hostage Taking",
+    "Lynching",
+    "Mass Shooting",
+    "Mass Shooting/Massacre",
+    "Massacre",
+    "Multiple",
+    "Shooting",
+    "Shooting/Stabbing",
+    "Stabbing",
+    "Stabbing/Axe Attack",
+    "Stabbing/Car Ramming",
+    "Stabbing/Shooting",
+    "Stabbing/Vehicle Ramming",
+    "Suicide Bombing",
+    "Vehicle Ramming",
+    "Vehicle Ramming/Stabbing"
+  ],
+  "majorCities": {
+    "Jerusalem": [
+      31.7683,
+      35.2137
+    ],
+    "Tel Aviv": [
+      32.0853,
+      34.7818
+    ],
+    "Haifa": [
+      32.794,
+      34.9896
+    ],
+    "Beersheba": [
+      31.2518,
+      34.7913
+    ],
+    "Netanya": [
+      32.3215,
+      34.8532
+    ],
+    "Ashkelon": [
+      31.6658,
+      34.5664
+    ],
+    "Ashdod": [
+      31.8044,
+      34.6553
+    ],
+    "Eilat": [
+      29.5577,
+      34.9519
+    ],
+    "Afula": [
+      32.6074,
+      35.2894
+    ],
+    "Hadera": [
+      32.434,
+      34.9196
+    ]
+  },
+  "metadata": {
+    "version": "2.0",
+    "lastUpdated": "2025-12-27",
+    "totalAttacks": 187,
+    "totalKilled": 2020,
+    "totalWounded": 6566,
+    "dateRange": {
+      "start": "1948-04-13",
+      "end": "2025-12-26"
+    }
+  }
+}
